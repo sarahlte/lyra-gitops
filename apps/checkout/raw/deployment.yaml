@@ -5,7 +5,7 @@ metadata:
   labels:
     app: checkout
 spec:
-  replicas: 2
+  replicas: 6 # remplace : value: 2 — décision documentée au TP2
   selector:
     matchLabels:
       app: checkout

@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: <URL de votre dépôt Git distant — voir note ci-dessous>
+    repoURL: https://github.com/sarahlte/lyra-gitops.git
     targetRevision: main
     path: apps/checkout/raw
   destination:

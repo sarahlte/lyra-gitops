@@ -8,7 +8,8 @@ spec:
   source:
     repoURL: https://github.com/sarahlte/lyra-gitops.git
     targetRevision: main
-    path: apps/checkout/overlays/prod     # remplace : apps/checkout/overlays/staging  destination:
+    path: apps/checkout/overlays/prod     # remplace : apps/checkout/overlays/staging
+  destination:
     server: https://kubernetes.default.svc
     namespace: default
   syncPolicy:
